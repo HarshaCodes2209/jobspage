@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Next Move</title>
+    <link rel="icon" type="image/x-icon" href="favicon1.png">
+    <style>
+        /* General styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        header nav a.active {
+            font-weight: bold;
+        }
+
+        /* Form container */
+        .form-container {
+            max-width: 600px;
+            margin: 2rem auto;
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-container h2 {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-container label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+
+        .form-container input[type="text"], .form-container select {
+            width: 100%;
+            padding: 0.8rem;
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            font-size: 1rem;
+        }
+
+        .form-container input[type="submit"] {
+            width: 100%;
+            padding: 1rem;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .form-container input[type="submit"]:hover {
+            background-color: #218838;
+        }
+
+        .result-container {
+            text-align: center;
+            margin-top: 2rem;
+            padding: 2rem;
+            background-color: #e9f7ef;
+            border-radius: 8px;
+            display: none; /* Initially hidden */
+        }
+
+        .result-container h3 {
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Next Move</h1>
+        <nav>
+            <a href="home.html" class="active">Home</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="jobs.html">Careers</a>
+            <a href="example.html">Feedback</a>
+            <a href="index.html" class="harsha">← Log Out</a>
+        </nav>
+    </header>
+
+    <section class="form-container">
+        <h2>Get Your Career Recommendation</h2>
+
+        <!-- Career Recommendation Form -->
+        <form id="careerForm">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required placeholder="Enter your name">
+
+            <label for="field">Preferred Career Field</label>
+            <select id="field" name="field" required>
+                <option value="">Select a field</option>
+                <option value="Technology">Technology</option>
+                <option value="Health">Health</option>
+                <option value="Business">Business</option>
+                <option value="Art">Art</option>
+                <option value="Education">Education</option>
+            </select>
+
+            <label for="skills">Your Top Skills (comma-separated)</label>
+            <input type="text" id="skills" name="skills" required placeholder="e.g., coding, design, communication">
+
+            <input type="submit" value="Get Recommendation">
+        </form>
+
+        <!-- Recommendation Result -->
+        <div class="result-container" id="resultContainer">
+            <h3>Career Recommendation for <span id="resultName"></span>:</h3>
+            <p id="careerRecommendation"></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 All rights reserved | Made by Neelesh R & Team</p>
+    </footer>
+
+    <script>
+        // JavaScript code for processing the form and generating career recommendations
+
+        // Function to generate career recommendation based on user input
+        document.getElementById('careerForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            // Get the form data
+            const name = document.getElementById('name').value;
+            const field = document.getElementById('field').value;
+            const skills = document.getElementById('skills').value;
+
+            // Generate career recommendation based on the selected field and skills
+            let recommendation = "";
+
+            // Career recommendation logic based on user input
+            if (field === 'Technology') {
+                recommendation = "Based on your interest in Technology and skills in " + skills + ", careers such as Software Developer, Data Scientist, or IT Specialist could be a great fit!";
+            } else if (field === 'Health') {
+                recommendation = "With your interest in Health and skills like " + skills + ", you may consider careers such as a Nurse, Doctor, or Healthcare Administrator.";
+            } else if (field === 'Business') {
+                recommendation = "In the Business field, with skills in " + skills + ", you could thrive as a Business Analyst, Entrepreneur, or Project Manager.";
+            } else if (field === 'Art') {
+                recommendation = "If you're passionate about Art and have skills like " + skills + ", you could become a Graphic Designer, Animator, or Illustrator.";
+            } else if (field === 'Education') {
+                recommendation = "Your skills in " + skills + " combined with an interest in Education could lead you to become a Teacher, Educational Counselor, or Curriculum Developer.";
+            } else {
+                recommendation = "Please select a valid field and provide your skills.";
+            }
+
+            // Display the result
+            document.getElementById('resultName').textContent = name;
+            document.getElementById('careerRecommendation').textContent = recommendation;
+            document.getElementById('resultContainer').style.display = 'block';
+        });
+    </script>
+</body>
+</html>

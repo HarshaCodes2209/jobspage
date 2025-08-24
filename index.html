@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="favicon1.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Guidance and Job Board</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&family=Roboto:wght@400;700&family=Roboto+Slab:wght@700&display=swap');
+        html{
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #fff;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background-color: #b30000;
+            color: #fff;
+            text-align: center;
+            padding: 20px 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            font-family: 'Roboto Slab', serif;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            font-weight: 700;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 1.2em;
+        }
+
+        nav {
+            background-color: #1e1e1e;
+            text-align: center;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 1.2em;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #b30000;
+            color: #fff;
+            transform: scale(1.1);
+        }
+
+        nav a.active {
+            background-color: #b30000;
+            color: #fff;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px auto;
+            width: 90%;
+            max-width: 1200px;
+            background-color: #1e1e1e;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            font-family: 'Roboto', sans-serif;
+        }
+
+        section h2 {
+            color: #b30000;
+            text-align: center;
+            margin-bottom: 20px;
+            font-family: 'Roboto Slab', serif;
+            font-size: 2em;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        ul li {
+            background: #292929;
+            margin: 10px 0;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            font-size: 1.2em;
+        }
+
+        ul li:hover {
+            background: #b30000;
+            color: #fff;
+        }
+
+        .job-posting {
+            margin: 15px 0;
+            padding: 15px;
+            background: #292929;
+            border-radius: 8px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .job-posting:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px 10px rgba(179, 0, 0, 1);
+        }
+
+        .job-posting p {
+            margin: 10px 0;
+            font-size: 120%;
+            font-family: 'Poppins', sans-serif;
+        }
+        .job-posting h4 {
+            font-size: 1.1em;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #292929;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #b30000;
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ff1a1a;
+        }
+        .harsha {
+        float: left;
+            margin-top: -140px;
+            font-size: 180%;
+        }
+    .harsha:hover {
+        background-color: black; /* Red background on hover */
+        color: #fff; /* Keep text white */
+        transform: scale(1.1); /* Slightly increase the size */
+    }.list-button {
+            display: block; /* Makes the link occupy the entire list item area */
+            text-decoration: none;
+            background: #292929; /* Slightly lighter grey */
+            color: #fff;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-size: 1.2em;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+            text-align: left;
+        }
+
+        .list-button:hover {
+            background: #b30000; /* Red on hover */
+            color: #fff;
+            transform: scale(1.05);
+        }
+
+    </style>
+</head>
+<body>
+    <header id="header">
+        <h1>Career Guidance and Job Board</h1>
+        <p>Your one-stop platform for career advice, jobs, and exam preparation</p>
+    </header>
+    <nav>
+        <a href="home.html" class="harsha">←Back</a>        
+        <a href="#streams">Streams</a>
+        <a href="#exams">Entrance Exams</a>
+        <a href="#job-board">Job Board</a>
+    </nav>
+
+    <section id="streams">
+        <h2 id="career-streams">Explore Career Streams</h2>
+        <ul>
+            <li><a href="science.html" class="list-button">Science</a></li>
+            <li><a href="commerce.html" class="list-button">Commerce</a></li>
+            <li><a href="arts.html" class="list-button">Arts</a></li>
+            <li><a href="engineering.html" class="list-button">Engineering</a></li>
+            <li><a href="medicine.html" class="list-button">Medicine</a></li>
+            <li><a href="entrepreneurship.html" class="list-button">Entrepreneurship</a></li>
+        </ul>
+    </section>
+
+    <section id="exams">
+        <h2 id="entrance-exams">Entrance Exams</h2>
+        <ul>
+            <li><a href="jee.html" class="list-button">JEE (Joint Entrance Exam) - Engineering</a></li>
+            <li><a href="neet.html" class="list-button">NEET (National Eligibility cum Entrance Test) - Medicine</a></li>
+            <li><a href="cat.html" class="list-button">CAT (Common Admission Test) - MBA</a></li>
+            <li><a href="clat.html" class="list-button">CLAT (Common Law Admission Test) - Law</a></li>
+            <li><a href="upsc.html" class="list-button">UPSC (Civil Services Examination) - Government Services</a></li>
+            
+        </ul>
+    </section>
+
+    <section id="job-board">
+        <h2 id="job-board-header">Job Board</h2>
+
+        <div class="job-posting">
+            <h4>General Physician - Healthy Life Clinics</h4>
+            <p>Location: Mumbai, India</p>
+            <p>Requirements: MBBS degree with at least 2 years of experience</p>
+            <p><strong>Apply by:</strong> Dec 15, 2024</p>
+        </div>
+
+        <div class="job-posting">
+            <h4>Entrepreneurship Program - Startup Accelerator</h4>
+            <p>Location: Remote (Online Program)</p>
+            <p>Requirements: Passion for startups, business plan proposal required</p>
+            <p><strong>Apply by:</strong> Dec 20, 2024</p>
+        </div>
+
+        <div class="job-posting">
+            <h4>Anesthesiologist - City Hospital</h4>
+            <p>Location: Bangalore, India</p>
+            <p>Requirements: MD in Anesthesiology, valid medical license</p>
+            <p><strong>Apply by:</strong> Dec 25, 2024</p>
+        </div>
+
+        <div class="job-posting">
+            <h4>Dentist - Smile Bright Dental Care</h4>
+            <p>Location: Chennai, India</p>
+            <p>Requirements: BDS or MDS degree, excellent patient handling skills</p>
+            <p><strong>Apply by:</strong> Dec 18, 2024</p>
+        </div>
+
+        <div class="job-posting">
+            <h4>Software Engineer - XYZ Tech</h4>
+            <p>Location: Bangalore, India</p>
+            <p>Requirements: Proficiency in Python, JavaScript</p>
+            <p><strong>Apply by:</strong> Dec 15, 2024</p>
+        </div>
+    </section>
+</body>
+</html>

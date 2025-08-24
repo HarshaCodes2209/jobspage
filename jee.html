@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JEE Preparation Guide</title>
+    <style>
+        /* Importing Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&family=Roboto:wght@400;700&display=swap');
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212; /* Dark background */
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #b22222; /* JEE-themed red */
+            color: #fff;
+            text-align: center;
+            padding: 30px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            font-family: 'Roboto', serif; /* Slab font for the header */
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        header p {
+            margin: 10px 0;
+            font-size: 1.4rem;
+            font-weight: 300;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #333;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            border-bottom: 2px solid #b22222;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.2rem;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #b22222;
+            color: #fff;
+            transform: scale(1.05);
+        }
+
+        /* Sections */
+        section {
+            margin: 40px auto;
+            padding: 25px;
+            width: 90%;
+            max-width: 1200px;
+            background-color: #1e1e1e;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        section h2 {
+            text-align: center;
+            color: #b22222;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-family: 'Roboto', serif;
+        }
+
+        /* List Styling */
+        ul {
+            list-style: none;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        ul li {
+            margin: 10px;
+            padding: 15px 30px;
+            background-color: #292929;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        ul li a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        ul li:hover {
+            background-color: #b22222;
+            transform: scale(1.05);
+        }
+
+        ul li a:hover {
+            color: #fff;
+        }
+        /* Styling the Resource Cards */
+        .resource-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        .resource-card {
+            background-color: #292929;
+            color: #fff;
+            padding: 20px;
+            border-radius: 15px;
+            width: 280px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+            font-family: 'Roboto', sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .resource-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 35px rgba(178, 34, 34, 0.6);  /* Red shadow on hover */
+        }
+
+        .resource-card h4 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #b22222;
+            margin-bottom: 10px;
+            text-align: center; /* Centering the heading */
+        }
+
+        .resource-card p {
+            font-size: 1rem;
+            margin-bottom: 20px;
+            text-align: center; /* Centering the paragraph text */
+            line-height: 1.5;
+        }
+
+        .resource-card a {
+            font-size: 1.1rem;
+            color: #b22222;
+            text-decoration: none;
+            padding: 10px 20px;
+            background-color: #fff;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            text-align: center;
+            display: inline-block; /* To center the link button */
+            margin-top: 10px;
+        }
+
+        .resource-card a:hover {
+            background-color: #b22222;
+            color: #fff;
+            transform: scale(1.05);
+        }
+
+        /* Scrollbar Styling */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #292929;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #b22222;
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ff4d4d;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1>JEE Preparation Guide</h1>
+        <p>Helpful resources and tips for acing the JEE exams</p>
+    </header>
+    <nav>
+        <a href="jobs.html">←Back</a> 
+        <a href="#study-material">Study Material</a>
+        <a href="#practice-tests">Practice Tests</a>
+        <a href="#resources">External Resources</a>
+    </nav>
+
+    <section id="study-material">
+        <h2>Study Material for JEE</h2>
+        <ul>
+            <li><a href="https://www.askiitians.com/" target="_blank">AskIITians - Study Material</a></li>
+            <li><a href="https://www.khanacademy.org/" target="_blank">Khan Academy - JEE Preparation</a></li>
+            <li><a href="https://www.unacademy.com/goal/jee-main-and-advanced-preparation/NTQwNw==" target="_blank">Unacademy - JEE Main & Advanced</a></li>
+            <li><a href="https://www.embibe.com/exams/jee-main/" target="_blank">Embibe - JEE Main Resources</a></li>
+            <li><a href="https://www.byjus.com/jee/" target="_blank">BYJU'S - JEE Preparation</a></li>
+            <li><a href="https://www.iit-jee.com/" target="_blank">IIT-JEE - Study Material</a></li>
+        </ul>
+    </section>
+
+    <section id="practice-tests">
+        <h2>Practice Tests</h2>
+        <ul>
+            <li><a href="https://www.embibe.com/exams/jee-main/" target="_blank">Embibe - JEE Main Practice Test</a></li>
+            <li><a href="https://www.careerlauncher.com/jee-main/" target="_blank">Career Launcher - JEE Practice Papers</a></li>
+            <li><a href="https://www.extramarks.com/jee" target="_blank">Extramarks - JEE Practice Test</a></li>
+            <li><a href="https://www.vidyamandir.com" target="_blank">Vidyamandir Classes - Mock Tests</a></li>
+        </ul>
+    </section>
+
+    <section id="resources">
+        <h2>External Resources</h2>
+        <div class="resource-container">
+            <div class="resource-card">
+                <h4>Study Material from IIT Bombay</h4>
+                <p>Get study materials from one of the most prestigious engineering institutes in India.</p>
+                <a href="https://www.iitb.ac.in/" target="_blank">Visit IIT Bombay</a>
+            </div>
+
+            <div class="resource-card">
+                <h4>JEE Physics Resources</h4>
+                <p>Physics Galaxy offers expert-curated content for JEE preparation in Physics.</p>
+                <a href="https://www.physicsgalaxy.com/" target="_blank">Explore Physics Galaxy</a>
+            </div>
+
+            <div class="resource-card">
+                <h4>JEE Preparation App</h4>
+                <p>Download this app for personalized JEE preparation materials and quizzes.</p>
+                <a href="https://play.google.com/store/apps/details?id=com.chemistry.expert.jee" target="_blank">Download the App</a>
+            </div>
+        </div>
+    </section>
+
+
+
+</body>
+</html>
